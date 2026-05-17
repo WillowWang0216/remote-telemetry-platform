@@ -1,0 +1,64 @@
+# Visual Studio
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.rsuser
+*.opensdf
+*.sdf
+*.cachefile
+*.ilk
+*.exp
+*.pdb
+*.lib
+*.idb
+*.pdb
+*.ilk
+
+# MFC / VS intermediate
+*.obj
+*.o
+*.res
+*.rsc
+*.ncb
+*.sbr
+*.tlb
+*.tlh
+*.bak
+*.cps
+*.APS
+*.pgs
+*.rc2
+*.rc
+*.ico
+
+# Build directories
+x64/
+x86/
+Debug/
+Release/
+RelWithDebInfo/
+MinSizeRel/
+Build/
+[Dd]ebug/
+[Rr]elease/
+
+# IntelliSense
+.ipch/
+*.vs/
+*.vc.db
+*.vc.vc.opendb
+*.vcproj.*.user
+
+# Res
+*.aps
+*.bsc
+*.gif
+*.bmp
+
+# General
+*.log
+*.tmp
+*.temp
+Thumbs.db
+.DS_Store
